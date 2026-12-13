@@ -1,0 +1,18 @@
+              Model  CV F1-macro  Test Accuracy  Test F1-macro
+      Random Forest       0.5912         0.5984         0.6007
+Logistic Regression       0.5596         0.5523         0.5566
+      Decision Tree       0.5232         0.5181         0.5129
+         KNN (k=15)       0.4920         0.5046         0.5077
+        Naive Bayes       0.2622         0.3055         0.2637
+
+Best: Random Forest
+              precision    recall  f1-score   support
+
+        Thap       0.73      0.75      0.74      1336
+  Trung Binh       0.56      0.60      0.58      1731
+         Kha       0.52      0.57      0.54      1696
+         Cao       0.64      0.47      0.54      1159
+
+    accuracy                           0.60      5922
+   macro avg       0.61      0.60      0.60      5922
+weighted avg       0.60      0.60      0.60      5922

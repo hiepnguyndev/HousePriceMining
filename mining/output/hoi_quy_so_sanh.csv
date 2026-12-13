@@ -1,0 +1,5 @@
+﻿Model,MAE (tỷ),RMSE (tỷ),R2
+Baseline (mean),1.8328,2.2008,-0.0
+Ridge (log y),1.2188,1.6271,0.4534
+Random Forest,0.993,1.3315,0.634
+Gradient Boosting,0.9895,1.3014,0.6504

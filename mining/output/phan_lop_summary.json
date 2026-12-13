@@ -1,0 +1,20 @@
+{
+  "best": "Random Forest",
+  "top_features": {
+    "num__DienTich": 0.1742,
+    "num__SoPhongTam": 0.0787,
+    "num__SoTang": 0.0699,
+    "num__DuongVao": 0.0642,
+    "num__SoPhongNgu": 0.0636,
+    "num__MatTien": 0.048,
+    "cat__TinhThanh_Ho Chi Minh": 0.0257,
+    "cat__TinhThanh_Binh Duong": 0.0227,
+    "cat__TinhThanh_Ha Noi": 0.0155,
+    "num__missingindicator_MatTien": 0.0127,
+    "cat__QuanHuyen_Hoai Duc": 0.0125,
+    "cat__QuanHuyen_Quan 12": 0.0124,
+    "cat__TinhTrangNoiThat_Day Du": 0.0122,
+    "cat__TinhTrangNoiThat_Khong Ro": 0.012,
+    "num__missingindicator_DuongVao": 0.0113
+  }
+}

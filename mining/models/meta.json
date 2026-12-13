@@ -1,0 +1,467 @@
+{
+ "tinh_quan": {
+  "An Giang": [
+   "Chau Doc",
+   "Long Xuyen"
+  ],
+  "Ba Ria Vung Tau": [
+   "Ba Ria",
+   "Chau Duc",
+   "Dat Do",
+   "Huyen Xuyen Moc",
+   "Long Dien",
+   "Phu My",
+   "Thanh Pho Vung Tau",
+   "Thi Xa Phu My",
+   "Vung Tau",
+   "Xuyen Moc"
+  ],
+  "Bac Giang": [
+   "Bac Giang",
+   "Hiep Hoa",
+   "Lang Giang",
+   "Luc Ngan",
+   "Viet Yen",
+   "Yen Dung"
+  ],
+  "Bac Lieu": [
+   "Bac Lieu"
+  ],
+  "Bac Ninh": [
+   "Bac Ninh",
+   "Thuan Thanh",
+   "Tien Du",
+   "Tu Son",
+   "Yen Phong"
+  ],
+  "Ben Tre": [
+   "Ben Tre",
+   "Chau Thanh",
+   "Cho Lach",
+   "Thanh Pho Ben Tre"
+  ],
+  "Binh Dinh": [
+   "An Nhon",
+   "Hoai Nhon",
+   "Quy Nhon",
+   "Thanh Pho Quy Nhon"
+  ],
+  "Binh Duong": [
+   "Bau Bang",
+   "Ben Cat",
+   "Di An",
+   "Phu Giao",
+   "Tan Uyen",
+   "Thanh Pho Di An",
+   "Thanh Pho Tan Uyen",
+   "Thanh Pho Thu Dau Mot",
+   "Thanh Pho Thuan An",
+   "Thu Dau Mot",
+   "Thuan An"
+  ],
+  "Binh Phuoc": [
+   "Chon Thanh",
+   "Dong Xoai",
+   "Thi Xa Dong Xoai"
+  ],
+  "Binh Thuan": [
+   "Dao Phu Quy",
+   "Ham Thuan Nam",
+   "La Gi",
+   "Phan Thiet",
+   "Thanh Pho Phan Thiet"
+  ],
+  "Ca Mau": [
+   "Ca Mau"
+  ],
+  "Can Tho": [
+   "Binh Thuy",
+   "Cai Rang",
+   "Ninh Kieu"
+  ],
+  "Da Nang": [
+   "Cam Le",
+   "Hai Chau",
+   "Hoa Vang",
+   "Lien Chieu",
+   "Ngu Hanh Son",
+   "Quan Cam Le",
+   "Quan Hai Chau",
+   "Quan Lien Chieu",
+   "Quan Ngu Hanh Son",
+   "Quan Thanh Khe",
+   "Son Tra",
+   "Thanh Khe"
+  ],
+  "Dak Lak": [
+   "Buon Ma Thuot",
+   "Cu Kuin",
+   "Cu M'gar",
+   "Ea Kar",
+   "Thanh Pho Buon Ma Thuot"
+  ],
+  "Dien Bien": [
+   "Dien Bien Phu",
+   "Thanh Pho Dien Bien Phu"
+  ],
+  "Dong Nai": [
+   "Bien Hoa",
+   "Huyen Long Thanh",
+   "Huyen Nhon Trach",
+   "Long Khanh",
+   "Long Thanh",
+   "Nhon Trach",
+   "Thong Nhat",
+   "Trang Bom",
+   "Vinh Cuu",
+   "Xuan Loc"
+  ],
+  "Dong Thap": [
+   "Cao Lanh",
+   "Sa Dec"
+  ],
+  "Gia Lai": [
+   "Chu Pah",
+   "Plei Ku",
+   "Thanh Pho Plei Ku"
+  ],
+  "Ha Giang": [
+   "Thanh Pho Ha Giang"
+  ],
+  "Ha Nam": [
+   "Kim Bang",
+   "Phu Ly",
+   "Thanh Liem"
+  ],
+  "Ha Noi": [
+   "Ba Dinh",
+   "Ba Vi",
+   "Bac Tu Liem",
+   "Cau Giay",
+   "Chuong My",
+   "Dan Phuong",
+   "Dong Anh",
+   "Dong Da",
+   "Gia Lam",
+   "Ha Dong",
+   "Hai Ba Trung",
+   "Hoai Duc",
+   "Hoan Kiem",
+   "Hoang Mai",
+   "Huyen Chuong My",
+   "Huyen Dan Phuong",
+   "Huyen Dong Anh",
+   "Huyen Gia Lam",
+   "Huyen Hoai Duc",
+   "Huyen Quoc Oai",
+   "Huyen Soc Son",
+   "Huyen Thanh Oai",
+   "Huyen Thanh Tri",
+   "Huyen Thuong Tin",
+   "Long Bien",
+   "Me Linh",
+   "Nam Tu Liem",
+   "Phu Xuyen",
+   "Phuong Viet Hung",
+   "Quan Ba Dinh",
+   "Quan Ha Dong",
+   "Quan Hai Ba Trung",
+   "Quan Hoang Mai",
+   "Quan Long Bien",
+   "Quan Nam Tu Liem",
+   "Quan Tay Ho",
+   "Quoc Oai",
+   "Soc Son",
+   "Son Tay",
+   "Tay Ho",
+   "Thach That",
+   "Thanh Oai",
+   "Thanh Tri",
+   "Thanh Xuan",
+   "Thuong Tin",
+   "Ung Hoa"
+  ],
+  "Ha Tinh": [
+   "Nghi Xuan",
+   "Thach Ha"
+  ],
+  "Hai Duong": [
+   "Chi Linh",
+   "Hai Duong",
+   "Kinh Mon",
+   "Thanh Mien"
+  ],
+  "Hai Phong": [
+   "An Duong",
+   "An Lao",
+   "Do Son",
+   "Duong Kinh",
+   "Hai An",
+   "Hong Bang",
+   "Huyen An Duong",
+   "Huyen Thuy Nguyen",
+   "Kien An",
+   "Kien Thuy",
+   "Le Chan",
+   "Ngo Quyen",
+   "Quan Hong Bang",
+   "Quan Kien An",
+   "Quan Le Chan",
+   "Thuy Nguyen"
+  ],
+  "Hau Giang": [
+   "Phung Hiep"
+  ],
+  "Ho Chi Minh": [
+   "Binh Chanh",
+   "Binh Tan",
+   "Binh Thanh",
+   "Can Gio",
+   "Cu Chi",
+   "Go Vap",
+   "Hoc Mon",
+   "Huyen Binh Chanh",
+   "Huyen Can Gio",
+   "Nha Be",
+   "Phu Nhuan",
+   "Phuong Binh Hung Hoa Tan",
+   "Quan 1",
+   "Quan 10",
+   "Quan 11",
+   "Quan 12",
+   "Quan 2",
+   "Quan 3",
+   "Quan 4",
+   "Quan 5",
+   "Quan 6",
+   "Quan 7",
+   "Quan 8",
+   "Quan 9",
+   "Quan Binh Tan",
+   "Quan Tan Binh",
+   "Quan Tan Phu",
+   "Tan Binh",
+   "Tan Phu",
+   "Thanh Pho Thu Duc",
+   "Thu Duc"
+  ],
+  "Hoa Binh": [
+   "Hoa Binh",
+   "Huyen Kim Boi",
+   "Huyen Luong Son",
+   "Lac Thuy",
+   "Luong Son",
+   "Thanh Pho Hoa Binh"
+  ],
+  "Hung Yen": [
+   "Huyen Khoai Chau",
+   "Huyen Van Giang",
+   "My Hao",
+   "Van Giang",
+   "Van Lam",
+   "Yen My"
+  ],
+  "Khanh Hoa": [
+   "Cam Lam",
+   "Cam Ranh",
+   "Dien Khanh",
+   "Huyen Dien Khanh",
+   "Nha Trang",
+   "Ninh Hoa",
+   "Thanh Pho Nha Trang",
+   "Van Ninh"
+  ],
+  "Khong Ro": [
+   "Khong Ro"
+  ],
+  "Kien Giang": [
+   "Ha Tien",
+   "Phu Quoc",
+   "Rach Gia",
+   "Thanh Pho Ha Tien",
+   "Thanh Pho Phu Quoc"
+  ],
+  "Lam Dong": [
+   "Bao Lam",
+   "Bao Loc",
+   "Da Lat",
+   "Di Linh",
+   "Don Duong",
+   "Duc Trong",
+   "Huyen Bao Lam",
+   "Huyen Don Duong"
+  ],
+  "Lang Son": [
+   "Lang Son"
+  ],
+  "Lao Cai": [
+   "Lao Cai",
+   "Sa Pa",
+   "Thi Xa Sa Pa"
+  ],
+  "Long An": [
+   "Ben Luc",
+   "Can Duoc",
+   "Can Giuoc",
+   "Chau Thanh",
+   "Duc Hoa",
+   "Huyen Ben Luc",
+   "Huyen Duc Hoa",
+   "Tan An",
+   "Tan Thanh",
+   "Thu Thua"
+  ],
+  "Nam Dinh": [
+   "Giao Thuy",
+   "Nam Dinh"
+  ],
+  "Nghe An": [
+   "Thai Hoa",
+   "Vinh"
+  ],
+  "Ninh Binh": [
+   "Ninh Binh"
+  ],
+  "Ninh Thuan": [
+   "Ninh Hai",
+   "Phan Rang - Thap Cham",
+   "Thuan Nam"
+  ],
+  "Phu Tho": [
+   "Ha Hoa",
+   "Phu Tho",
+   "Thanh Thuy",
+   "Viet Tri"
+  ],
+  "Phu Yen": [
+   "Dong Hoa",
+   "Tuy Hoa"
+  ],
+  "Quang Nam": [
+   "Dien Ban",
+   "Duy Xuyen",
+   "Hoi An",
+   "Nui Thanh",
+   "Tam Ky"
+  ],
+  "Quang Ngai": [
+   "Ly Son",
+   "Quang Ngai"
+  ],
+  "Quang Ninh": [
+   "Cam Pha",
+   "Ha Long",
+   "Huyen Van Don",
+   "Mong Cai",
+   "Thanh Pho Cam Pha",
+   "Thanh Pho Ha Long",
+   "Thanh Pho Mong Cai",
+   "Uong Bi",
+   "Van Don"
+  ],
+  "Quang Tri": [
+   "Dong Ha",
+   "Thanh Pho Dong Ha"
+  ],
+  "Soc Trang": [
+   "Soc Trang"
+  ],
+  "Son La": [
+   "Moc Chau"
+  ],
+  "Tay Ninh": [
+   "Go Dau",
+   "Hoa Thanh",
+   "Tay Ninh",
+   "Trang Bang"
+  ],
+  "Thai Binh": [
+   "Thai Binh",
+   "Thai Thuy"
+  ],
+  "Thai Nguyen": [
+   "Pho Yen",
+   "Song Cong",
+   "Thai Nguyen"
+  ],
+  "Thanh Hoa": [
+   "Dong Son",
+   "Hoang Hoa",
+   "Sam Son",
+   "Thach Thanh",
+   "Thanh Hoa",
+   "Thanh Pho Thanh Hoa"
+  ],
+  "Thua Thien Hue": [
+   "Hue",
+   "Huong Thuy",
+   "Huong Tra"
+  ],
+  "Tien Giang": [
+   "Cai Lay",
+   "Chau Thanh",
+   "Cho Gao",
+   "Go Cong",
+   "My Tho"
+  ],
+  "Tra Vinh": [
+   "Tra Vinh"
+  ],
+  "Tuyen Quang": [
+   "Son Duong"
+  ],
+  "Vinh Long": [
+   "Binh Minh",
+   "Long Ho",
+   "Vinh Long"
+  ],
+  "Vinh Phuc": [
+   "Huyen Yen Lac",
+   "Phuc Yen",
+   "Vinh Tuong",
+   "Vinh Yen"
+  ],
+  "Yen Bai": [
+   "Nghia Lo",
+   "Yen Bai"
+  ]
+ },
+ "cluster_feats": [
+  "DienTich",
+  "TrieuMoiM2",
+  "SoTang",
+  "SoPhongNgu"
+ ],
+ "TinhTrangPhapLy": [
+  "Co So Do So Hong",
+  "Hop Dong Mua Ban",
+  "Khong Ro"
+ ],
+ "TinhTrangNoiThat": [
+  "Co Ban",
+  "Day Du",
+  "Khong Ro"
+ ],
+ "HuongNha": [
+  "Bac",
+  "Dong",
+  "Dong - Bac",
+  "Dong - Nam",
+  "Khong Ro",
+  "Nam",
+  "Tay",
+  "Tay - Bac",
+  "Tay - Nam"
+ ],
+ "HuongBanCong": [
+  "Bac",
+  "Dong",
+  "Dong - Bac",
+  "Dong - Nam",
+  "Khong Ro",
+  "Nam",
+  "Tay",
+  "Tay - Bac",
+  "Tay - Nam"
+ ]
+}

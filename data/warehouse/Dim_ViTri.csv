@@ -1,0 +1,310 @@
+﻿MaViTri,TinhThanh,QuanHuyen
+1,An Giang,Chau Doc
+2,An Giang,Long Xuyen
+3,Ba Ria Vung Tau,Ba Ria
+4,Ba Ria Vung Tau,Chau Duc
+5,Ba Ria Vung Tau,Dat Do
+6,Ba Ria Vung Tau,Huyen Xuyen Moc
+7,Ba Ria Vung Tau,Long Dien
+8,Ba Ria Vung Tau,Phu My
+9,Ba Ria Vung Tau,Thanh Pho Vung Tau
+10,Ba Ria Vung Tau,Thi Xa Phu My
+11,Ba Ria Vung Tau,Vung Tau
+12,Ba Ria Vung Tau,Xuyen Moc
+13,Bac Giang,Bac Giang
+14,Bac Giang,Hiep Hoa
+15,Bac Giang,Lang Giang
+16,Bac Giang,Luc Ngan
+17,Bac Giang,Viet Yen
+18,Bac Giang,Yen Dung
+19,Bac Lieu,Bac Lieu
+20,Bac Ninh,Bac Ninh
+21,Bac Ninh,Thuan Thanh
+22,Bac Ninh,Tien Du
+23,Bac Ninh,Tu Son
+24,Bac Ninh,Yen Phong
+25,Ben Tre,Ben Tre
+26,Ben Tre,Chau Thanh
+27,Ben Tre,Cho Lach
+28,Ben Tre,Thanh Pho Ben Tre
+29,Binh Dinh,An Nhon
+30,Binh Dinh,Hoai Nhon
+31,Binh Dinh,Quy Nhon
+32,Binh Dinh,Thanh Pho Quy Nhon
+33,Binh Duong,Bau Bang
+34,Binh Duong,Ben Cat
+35,Binh Duong,Di An
+36,Binh Duong,Phu Giao
+37,Binh Duong,Tan Uyen
+38,Binh Duong,Thanh Pho Di An
+39,Binh Duong,Thanh Pho Tan Uyen
+40,Binh Duong,Thanh Pho Thu Dau Mot
+41,Binh Duong,Thanh Pho Thuan An
+42,Binh Duong,Thu Dau Mot
+43,Binh Duong,Thuan An
+44,Binh Phuoc,Chon Thanh
+45,Binh Phuoc,Dong Xoai
+46,Binh Phuoc,Thi Xa Dong Xoai
+47,Binh Thuan,Dao Phu Quy
+48,Binh Thuan,Ham Thuan Nam
+49,Binh Thuan,La Gi
+50,Binh Thuan,Phan Thiet
+51,Binh Thuan,Thanh Pho Phan Thiet
+52,Ca Mau,Ca Mau
+53,Can Tho,Binh Thuy
+54,Can Tho,Cai Rang
+55,Can Tho,Ninh Kieu
+56,Da Nang,Cam Le
+57,Da Nang,Hai Chau
+58,Da Nang,Hoa Vang
+59,Da Nang,Lien Chieu
+60,Da Nang,Ngu Hanh Son
+61,Da Nang,Quan Cam Le
+62,Da Nang,Quan Hai Chau
+63,Da Nang,Quan Lien Chieu
+64,Da Nang,Quan Ngu Hanh Son
+65,Da Nang,Quan Thanh Khe
+66,Da Nang,Son Tra
+67,Da Nang,Thanh Khe
+68,Dak Lak,Buon Ma Thuot
+69,Dak Lak,Cu Kuin
+70,Dak Lak,Cu M'gar
+71,Dak Lak,Ea Kar
+72,Dak Lak,Thanh Pho Buon Ma Thuot
+73,Dien Bien,Dien Bien Phu
+74,Dien Bien,Thanh Pho Dien Bien Phu
+75,Dong Nai,Bien Hoa
+76,Dong Nai,Huyen Long Thanh
+77,Dong Nai,Huyen Nhon Trach
+78,Dong Nai,Long Khanh
+79,Dong Nai,Long Thanh
+80,Dong Nai,Nhon Trach
+81,Dong Nai,Thong Nhat
+82,Dong Nai,Trang Bom
+83,Dong Nai,Vinh Cuu
+84,Dong Nai,Xuan Loc
+85,Dong Thap,Cao Lanh
+86,Dong Thap,Sa Dec
+87,Gia Lai,Chu Pah
+88,Gia Lai,Plei Ku
+89,Gia Lai,Thanh Pho Plei Ku
+90,Ha Giang,Thanh Pho Ha Giang
+91,Ha Nam,Kim Bang
+92,Ha Nam,Phu Ly
+93,Ha Nam,Thanh Liem
+94,Ha Noi,Ba Dinh
+95,Ha Noi,Ba Vi
+96,Ha Noi,Bac Tu Liem
+97,Ha Noi,Cau Giay
+98,Ha Noi,Chuong My
+99,Ha Noi,Dan Phuong
+100,Ha Noi,Dong Anh
+101,Ha Noi,Dong Da
+102,Ha Noi,Gia Lam
+103,Ha Noi,Ha Dong
+104,Ha Noi,Hai Ba Trung
+105,Ha Noi,Hoai Duc
+106,Ha Noi,Hoan Kiem
+107,Ha Noi,Hoang Mai
+108,Ha Noi,Huyen Chuong My
+109,Ha Noi,Huyen Dan Phuong
+110,Ha Noi,Huyen Dong Anh
+111,Ha Noi,Huyen Gia Lam
+112,Ha Noi,Huyen Hoai Duc
+113,Ha Noi,Huyen Quoc Oai
+114,Ha Noi,Huyen Soc Son
+115,Ha Noi,Huyen Thanh Oai
+116,Ha Noi,Huyen Thanh Tri
+117,Ha Noi,Huyen Thuong Tin
+118,Ha Noi,Long Bien
+119,Ha Noi,Me Linh
+120,Ha Noi,Nam Tu Liem
+121,Ha Noi,Phu Xuyen
+122,Ha Noi,Phuong Viet Hung
+123,Ha Noi,Quan Ba Dinh
+124,Ha Noi,Quan Ha Dong
+125,Ha Noi,Quan Hai Ba Trung
+126,Ha Noi,Quan Hoang Mai
+127,Ha Noi,Quan Long Bien
+128,Ha Noi,Quan Nam Tu Liem
+129,Ha Noi,Quan Tay Ho
+130,Ha Noi,Quoc Oai
+131,Ha Noi,Soc Son
+132,Ha Noi,Son Tay
+133,Ha Noi,Tay Ho
+134,Ha Noi,Thach That
+135,Ha Noi,Thanh Oai
+136,Ha Noi,Thanh Tri
+137,Ha Noi,Thanh Xuan
+138,Ha Noi,Thuong Tin
+139,Ha Noi,Ung Hoa
+140,Ha Tinh,Nghi Xuan
+141,Ha Tinh,Thach Ha
+142,Hai Duong,Chi Linh
+143,Hai Duong,Hai Duong
+144,Hai Duong,Kinh Mon
+145,Hai Duong,Thanh Mien
+146,Hai Phong,An Duong
+147,Hai Phong,An Lao
+148,Hai Phong,Do Son
+149,Hai Phong,Duong Kinh
+150,Hai Phong,Hai An
+151,Hai Phong,Hong Bang
+152,Hai Phong,Huyen An Duong
+153,Hai Phong,Huyen Thuy Nguyen
+154,Hai Phong,Kien An
+155,Hai Phong,Kien Thuy
+156,Hai Phong,Le Chan
+157,Hai Phong,Ngo Quyen
+158,Hai Phong,Quan Hong Bang
+159,Hai Phong,Quan Kien An
+160,Hai Phong,Quan Le Chan
+161,Hai Phong,Thuy Nguyen
+162,Hau Giang,Phung Hiep
+163,Ho Chi Minh,Binh Chanh
+164,Ho Chi Minh,Binh Tan
+165,Ho Chi Minh,Binh Thanh
+166,Ho Chi Minh,Can Gio
+167,Ho Chi Minh,Cu Chi
+168,Ho Chi Minh,Go Vap
+169,Ho Chi Minh,Hoc Mon
+170,Ho Chi Minh,Huyen Binh Chanh
+171,Ho Chi Minh,Huyen Can Gio
+172,Ho Chi Minh,Nha Be
+173,Ho Chi Minh,Phu Nhuan
+174,Ho Chi Minh,Phuong Binh Hung Hoa Tan
+175,Ho Chi Minh,Quan 1
+176,Ho Chi Minh,Quan 10
+177,Ho Chi Minh,Quan 11
+178,Ho Chi Minh,Quan 12
+179,Ho Chi Minh,Quan 2
+180,Ho Chi Minh,Quan 3
+181,Ho Chi Minh,Quan 4
+182,Ho Chi Minh,Quan 5
+183,Ho Chi Minh,Quan 6
+184,Ho Chi Minh,Quan 7
+185,Ho Chi Minh,Quan 8
+186,Ho Chi Minh,Quan 9
+187,Ho Chi Minh,Quan Binh Tan
+188,Ho Chi Minh,Quan Tan Binh
+189,Ho Chi Minh,Quan Tan Phu
+190,Ho Chi Minh,Tan Binh
+191,Ho Chi Minh,Tan Phu
+192,Ho Chi Minh,Thanh Pho Thu Duc
+193,Ho Chi Minh,Thu Duc
+194,Hoa Binh,Hoa Binh
+195,Hoa Binh,Huyen Kim Boi
+196,Hoa Binh,Huyen Luong Son
+197,Hoa Binh,Lac Thuy
+198,Hoa Binh,Luong Son
+199,Hoa Binh,Thanh Pho Hoa Binh
+200,Hung Yen,Huyen Khoai Chau
+201,Hung Yen,Huyen Van Giang
+202,Hung Yen,My Hao
+203,Hung Yen,Van Giang
+204,Hung Yen,Van Lam
+205,Hung Yen,Yen My
+206,Khanh Hoa,Cam Lam
+207,Khanh Hoa,Cam Ranh
+208,Khanh Hoa,Dien Khanh
+209,Khanh Hoa,Huyen Dien Khanh
+210,Khanh Hoa,Nha Trang
+211,Khanh Hoa,Ninh Hoa
+212,Khanh Hoa,Thanh Pho Nha Trang
+213,Khanh Hoa,Van Ninh
+214,Khong Ro,Khong Ro
+215,Kien Giang,Ha Tien
+216,Kien Giang,Phu Quoc
+217,Kien Giang,Rach Gia
+218,Kien Giang,Thanh Pho Ha Tien
+219,Kien Giang,Thanh Pho Phu Quoc
+220,Lam Dong,Bao Lam
+221,Lam Dong,Bao Loc
+222,Lam Dong,Da Lat
+223,Lam Dong,Di Linh
+224,Lam Dong,Don Duong
+225,Lam Dong,Duc Trong
+226,Lam Dong,Huyen Bao Lam
+227,Lam Dong,Huyen Don Duong
+228,Lang Son,Lang Son
+229,Lao Cai,Lao Cai
+230,Lao Cai,Sa Pa
+231,Lao Cai,Thi Xa Sa Pa
+232,Long An,Ben Luc
+233,Long An,Can Duoc
+234,Long An,Can Giuoc
+235,Long An,Chau Thanh
+236,Long An,Duc Hoa
+237,Long An,Huyen Ben Luc
+238,Long An,Huyen Duc Hoa
+239,Long An,Tan An
+240,Long An,Tan Thanh
+241,Long An,Thu Thua
+242,Nam Dinh,Giao Thuy
+243,Nam Dinh,Nam Dinh
+244,Nghe An,Thai Hoa
+245,Nghe An,Vinh
+246,Ninh Binh,Ninh Binh
+247,Ninh Thuan,Ninh Hai
+248,Ninh Thuan,Phan Rang - Thap Cham
+249,Ninh Thuan,Thuan Nam
+250,Phu Tho,Ha Hoa
+251,Phu Tho,Phu Tho
+252,Phu Tho,Thanh Thuy
+253,Phu Tho,Viet Tri
+254,Phu Yen,Dong Hoa
+255,Phu Yen,Tuy Hoa
+256,Quang Nam,Dien Ban
+257,Quang Nam,Duy Xuyen
+258,Quang Nam,Hoi An
+259,Quang Nam,Nui Thanh
+260,Quang Nam,Tam Ky
+261,Quang Ngai,Ly Son
+262,Quang Ngai,Quang Ngai
+263,Quang Ninh,Cam Pha
+264,Quang Ninh,Ha Long
+265,Quang Ninh,Huyen Van Don
+266,Quang Ninh,Mong Cai
+267,Quang Ninh,Thanh Pho Cam Pha
+268,Quang Ninh,Thanh Pho Ha Long
+269,Quang Ninh,Thanh Pho Mong Cai
+270,Quang Ninh,Uong Bi
+271,Quang Ninh,Van Don
+272,Quang Tri,Dong Ha
+273,Quang Tri,Thanh Pho Dong Ha
+274,Soc Trang,Soc Trang
+275,Son La,Moc Chau
+276,Tay Ninh,Go Dau
+277,Tay Ninh,Hoa Thanh
+278,Tay Ninh,Tay Ninh
+279,Tay Ninh,Trang Bang
+280,Thai Binh,Thai Binh
+281,Thai Binh,Thai Thuy
+282,Thai Nguyen,Pho Yen
+283,Thai Nguyen,Song Cong
+284,Thai Nguyen,Thai Nguyen
+285,Thanh Hoa,Dong Son
+286,Thanh Hoa,Hoang Hoa
+287,Thanh Hoa,Sam Son
+288,Thanh Hoa,Thach Thanh
+289,Thanh Hoa,Thanh Hoa
+290,Thanh Hoa,Thanh Pho Thanh Hoa
+291,Thua Thien Hue,Hue
+292,Thua Thien Hue,Huong Thuy
+293,Thua Thien Hue,Huong Tra
+294,Tien Giang,Cai Lay
+295,Tien Giang,Chau Thanh
+296,Tien Giang,Cho Gao
+297,Tien Giang,Go Cong
+298,Tien Giang,My Tho
+299,Tra Vinh,Tra Vinh
+300,Tuyen Quang,Son Duong
+301,Vinh Long,Binh Minh
+302,Vinh Long,Long Ho
+303,Vinh Long,Vinh Long
+304,Vinh Phuc,Huyen Yen Lac
+305,Vinh Phuc,Phuc Yen
+306,Vinh Phuc,Vinh Tuong
+307,Vinh Phuc,Vinh Yen
+308,Yen Bai,Nghia Lo
+309,Yen Bai,Yen Bai

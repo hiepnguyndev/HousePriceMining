@@ -1,0 +1,22 @@
+|--- num__SoPhongTam <= 2.50
+|   |--- cat__TinhThanh_Ho Chi Minh <= 0.50
+|   |   |--- cat__TinhThanh_Ha Noi <= 0.50
+|   |   |   |--- class: Thap
+|   |   |--- cat__TinhThanh_Ha Noi >  0.50
+|   |   |   |--- class: Thap
+|   |--- cat__TinhThanh_Ho Chi Minh >  0.50
+|   |   |--- num__DienTich <= 42.25
+|   |   |   |--- class: Thap
+|   |   |--- num__DienTich >  42.25
+|   |   |   |--- class: Trung Binh
+|--- num__SoPhongTam >  2.50
+|   |--- num__DienTich <= 36.60
+|   |   |--- num__SoTang <= 4.50
+|   |   |   |--- class: Thap
+|   |   |--- num__SoTang >  4.50
+|   |   |   |--- class: Trung Binh
+|   |--- num__DienTich >  36.60
+|   |   |--- num__SoTang <= 3.50
+|   |   |   |--- class: Kha
+|   |   |--- num__SoTang >  3.50
+|   |   |   |--- class: Kha
